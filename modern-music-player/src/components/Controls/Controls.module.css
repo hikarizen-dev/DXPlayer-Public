@@ -1,0 +1,57 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: var(--background-color);
+}
+
+.button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: transform 0.2s;
+}
+
+.button:hover {
+  transform: scale(1.1);
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  fill: var(--icon-color);
+}
+
+.volume-control {
+  display: flex;
+  align-items: center;
+}
+
+.volume-slider {
+  width: 100px;
+  margin-left: 10px;
+}
+
+.playlist {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.playlist-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.playlist-item:hover {
+  background-color: var(--hover-color);
+}
+
+.current-song {
+  font-weight: bold;
+  color: var(--primary-color);
+}
